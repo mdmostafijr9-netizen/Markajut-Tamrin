@@ -1,0 +1,6 @@
+{
+  "name": "মারকাজুত তামরীন মাদরাসা চট্টগ্রাম",
+  "description": "একটি আদর্শ জাতি গঠনে — নূরানী, ইবতেদায়ী, দাখিল ও স্বতন্ত্র আদর্শ হিফজুল কুরআন বিভাগ (প্রতিষ্ঠিত ২০২০)। আবাসিক, অনাবাসিক ও ডে-কেয়ার সুবিধা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
